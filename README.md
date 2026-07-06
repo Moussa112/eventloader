@@ -107,7 +107,7 @@ composer install
 ### Run the Symfony command
 php bin/console app:load-events
 
-⚠️ This runs in an infinite loop.
+⚠️ This runs in an infinite loop as required.
 
 ---
 
